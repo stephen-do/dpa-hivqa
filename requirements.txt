@@ -1,0 +1,12 @@
+numpy
+pandas
+Pillow
+tqdm
+transformers
+tensorboard
+timm
+pytorch-lightning
+pydash
+scikit-learn
+torchinfo
+hi-ml-multimodal>=0.2.0
