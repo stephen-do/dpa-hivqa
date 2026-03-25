@@ -18,9 +18,8 @@ cd dpa-hivqa
 
 ### 2. Install Requirements
 ```bash
-conda create -n rad python=3.8
+conda create -n rad python=3.8.20
 conda activate rad
-pip install torch==1.10.0+cu113 torchvision==0.11.1+cu113 --index-url https://download.pytorch.org/whl/cu113
 pip install -r requirements.txt
 ```
 
